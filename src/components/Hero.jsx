@@ -1,34 +1,6 @@
 import React from 'react'
-import heroImg from '../assets/hero-portrait.webp'
+import portrait from '../assets/portrait.webp'
 import { socials } from './socials'
-
-// Each PORTFOLIO line is SVG text stretched to the full viewBox width
-// (textLength), so it fills the column exactly whatever serif the device
-// falls back to, and can never overflow on narrow screens.
-const VIEW_W = 1000
-const FONT_SIZE = 182
-const CAP = 128 // approx. cap height of Palatino at FONT_SIZE
-const GAP = 30
-const STROKE = 3
-const lineY = i => STROKE + CAP + i * (CAP + GAP)
-const VIEW_H = lineY(2) + STROKE
-
-const Marquee = ({ lines, className }) => (
-  <svg className={className} viewBox={`0 0 ${VIEW_W} ${VIEW_H}`} fontSize={FONT_SIZE} aria-hidden="true" focusable="false">
-    {lines.map(({ index, variant }) => (
-      <text
-        key={index}
-        x="0"
-        y={lineY(index)}
-        textLength={VIEW_W}
-        lengthAdjust="spacingAndGlyphs"
-        className={variant === 'solid' ? 'marquee-solid' : 'marquee-outline'}
-      >
-        PORTFOLIO
-      </text>
-    ))}
-  </svg>
-)
 
 const Hero = () => {
   return (
@@ -36,15 +8,22 @@ const Hero = () => {
       <div className="container hero-grid">
 
         <div className="hero-text">
-          <p className="eyebrow">Causal AI · Machine Learning · Catania</p>
+          <p className="eyebrow">Egocentric Vision · Machine Learning · Catania</p>
           <h1 className="hero-title">
             Emanuele<br />
             <em>Galiano</em>
           </h1>
-          <p className="hero-lede">
-            Computer Science graduate (110/110 cum laude, UNICT) and research group member at Co-AI IPLAB.
-            I explore how causal inference can move machine learning beyond correlation, toward reasoning and explainability.
-          </p>
+          <div className="hero-lede">
+            <p>
+              Computer Science graduate (110/110 cum laude, UNICT), now a master's student
+              at the University of Catania and member of the <a href="https://coai-iplab.github.io" target="_blank" rel="noopener noreferrer">Co-AI</a> research
+              group at <a href="https://iplab.dmi.unict.it" target="_blank" rel="noopener noreferrer">IPLAB</a>.
+            </p>
+            <p>
+              As a master's student I work on egocentric vision, under the supervision
+              of <a href="https://antoninofurnari.github.io/" target="_blank" rel="noopener noreferrer">Prof. Antonino Furnari</a>.
+            </p>
+          </div>
 
           <div className="hero-actions">
             <a href="#work" className="btn">Selected work</a>
@@ -62,23 +41,9 @@ const Hero = () => {
           </ul>
         </div>
 
-        {/* Outlined lines behind the cut-out photo; the photo fades out at the
-            bottom, where the solid last line sits in front of it, fully opaque */}
-        <div className="hero-stage">
-          <div className="hero-stage-text">
-            <Marquee
-              className="marquee"
-              lines={[
-                { index: 0, variant: 'outline' },
-                { index: 1, variant: 'outline' },
-              ]}
-            />
-          </div>
-          <img src={heroImg} alt="Emanuele Galiano presenting a research talk" className="hero-person" width="775" height="1057" fetchPriority="high" />
-          <div className="hero-stage-text hero-stage-front">
-            <Marquee className="marquee" lines={[{ index: 2, variant: 'solid' }]} />
-          </div>
-        </div>
+        <figure className="hero-photo">
+          <img src={portrait} alt="Emanuele Galiano giving a research talk" width="2400" height="1600" fetchPriority="high" />
+        </figure>
 
       </div>
     </section>

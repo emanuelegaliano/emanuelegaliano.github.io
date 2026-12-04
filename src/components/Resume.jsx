@@ -12,19 +12,19 @@ const journey = [
     type: 'Education',
     years: '2027 ─ Curr.',
     title: 'Upcoming MSc in AI',
-    body: 'Focusing on Causal Analysis and Advanced Machine Learning',
+    body: 'Focusing on Egocentric Vision and Advanced Machine Learning',
   },
   {
     type: 'Experience',
     years: '2026 ─ Curr.',
     title: 'Research Group Member',
-    body: <><ExtLink href="https://coai-iplab.github.io/">Co-AI IPLAB</ExtLink> — Causal Object-centric AI</>,
+    body: <><ExtLink href="https://coai-iplab.github.io">Co-AI</ExtLink> research group at <ExtLink href="https://iplab.dmi.unict.it">IPLAB</ExtLink></>,
   },
   {
     type: 'Education',
     years: '2023 ─ 2026',
     title: 'BSc in Computer Science',
-    body: <>Università di Catania (UNICT) - <ExtLink href="https://web.dmi.unict.it/en">Department of Mathematics and Computer Science</ExtLink> — Grade: 110/110 Cum Laude</>,
+    body: <>Università di Catania (UNICT), <ExtLink href="https://web.dmi.unict.it/en">Department of Mathematics and Computer Science</ExtLink>. Grade: 110/110 Cum Laude</>,
   },
   {
     type: 'Experience',
@@ -36,7 +36,7 @@ const journey = [
     type: 'Education',
     years: '2018 ─ 2022',
     title: 'High School Diploma',
-    body: <><ExtLink href="https://www.majoranascordia.edu.it/">Liceo Scientifico Ettore Majorana</ExtLink> — Grade: 100/100</>,
+    body: <><ExtLink href="https://www.majoranascordia.edu.it/">Liceo Scientifico Ettore Majorana</ExtLink>. Grade: 100/100</>,
   },
 ]
 

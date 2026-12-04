@@ -28,19 +28,21 @@ const ImageCover = ({ src, alt, className }) => (
   </div>
 )
 
-const SyllogeCover = () => (
-  <div className="cover cover-sylloge">
-    <div className="tex-page">
-      <p className="tex-kicker">Course notes</p>
-      <p className="tex-title">Sylloge</p>
-      <p className="tex-author">by Manu</p>
-      <hr />
-      <div className="tex-formula" aria-label="P(Y | do(T = t)) = sum over z of P(Y | T = t, Z = z) P(z)">
-        <i>P</i>(<i>Y</i> | do(<i>T</i> = <i>t</i>)) = <span className="tex-sum">∑<sub><i>z</i></sub></span> <i>P</i>(<i>Y</i> | <i>T</i> = <i>t</i>, <i>Z</i> = <i>z</i>) <i>P</i>(<i>z</i>)
+// Sylloge: a page of structured course notes, drawn in CSS
+const notesBoxes = ['Definitions', 'Theorems', 'Exercises']
+
+const NotesCover = () => (
+  <div className="cover cover-notes" role="img" aria-label="A page of course notes with lined paper and coloured boxes">
+    <div className="notes-page">
+      <p className="notes-title">Sylloge</p>
+      <div className="notes-body">
+        <div className="notes-lines" />
+        <div className="notes-boxes">
+          {notesBoxes.map(label => (
+            <div key={label} className="notes-box"><span>{label}</span></div>
+          ))}
+        </div>
       </div>
-      <span className="tex-line" />
-      <span className="tex-line" />
-      <span className="tex-line short" />
     </div>
   </div>
 )
@@ -105,7 +107,7 @@ const projectsData = [
       { label: 'Repo', href: 'https://github.com/emanuelegaliano/Sylloge-by-Manu', github: true },
     ],
     version: 'Open Access',
-    cover: <SyllogeCover />,
+    cover: <NotesCover />,
   },
 ]
 
@@ -133,7 +135,7 @@ const Work = () => {
                 {project.credit && (
                   <figcaption>
                     Image from: <a href={project.credit.href} target="_blank" rel="noopener noreferrer"><cite>{project.credit.title}</cite></a>
-                    <span className="credit-author"> — {project.credit.author}</span>
+                    <span className="credit-author"> ({project.credit.author})</span>
                   </figcaption>
                 )}
               </figure>
