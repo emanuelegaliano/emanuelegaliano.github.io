@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# LaTeX build files (CV sources in cv/)
+cv/*.aux
+cv/*.fdb_latexmk
+cv/*.fls
+cv/*.out
+cv/*.synctex.gz
+cv/*.pdf

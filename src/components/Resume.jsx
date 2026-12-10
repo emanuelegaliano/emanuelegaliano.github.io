@@ -1,5 +1,5 @@
 import React from 'react'
-import { GraduationCap, Briefcase, MapPin, Mail } from 'lucide-react'
+import { GraduationCap, Briefcase, MapPin, Mail, FileDown } from 'lucide-react'
 
 const ExtLink = ({ href, children }) => (
   <a href={href} target="_blank" rel="noopener noreferrer" className="inline-link">{children}</a>
@@ -65,9 +65,14 @@ const Resume = () => {
 
         <div className="resume-header">
           <h2 className="section-title">Education <em>&amp;</em> Experience</h2>
-          <div className="journey-legend">
-            <span className="legend-item"><GraduationCap size={15} /> Education</span>
-            <span className="legend-item legend-exp"><Briefcase size={15} /> Experience</span>
+          <div className="resume-header-side">
+            <div className="journey-legend">
+              <span className="legend-item"><GraduationCap size={15} /> Education</span>
+              <span className="legend-item legend-exp"><Briefcase size={15} /> Experience</span>
+            </div>
+            <a href="/cv/Galiano_CV_Europass.pdf" className="btn btn-small" target="_blank" rel="noopener noreferrer">
+              <FileDown size={16} /> Full CV (PDF)
+            </a>
           </div>
         </div>
 

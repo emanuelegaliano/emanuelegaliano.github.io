@@ -1,0 +1,109 @@
+% !TEX encoding = UTF-8
+% !TEX program = pdflatex
+% CV Europass (classe europasscv, TeX Live). Compila con: latexmk -pdf Galiano_CV_Europass.tex
+
+\documentclass[english,a4paper,nototpages]{europasscv}
+\usepackage[english]{babel}
+
+\ecvname{Emanuele Galiano}
+\ecvaddress{Catania, Italy}
+% \ecvmobile{+39 ...}
+\ecvemail{galianoo.emanuele@gmail.com \quad emanuele.galiano@studium.unict.it}
+\ecvhomepage{emanuelegaliano.github.io}
+\ecvgithubpage{github.com/emanuelegaliano}
+\ecvlinkedinpage{linkedin.com/in/emanuele-galiano-5806083b0}
+% \ecvdateofbirth{...}
+% \ecvnationality{Italian}
+
+% Foto: ritaglio del ritratto del sito. Per toglierla basta commentare la riga.
+\ecvpicture[width=3.2cm]{photo.jpg}
+
+\begin{document}
+\begin{europasscv}
+
+\ecvpersonalinfo
+
+\ecvbigitem{Research interests}{Egocentric Vision, Machine Learning, Deep Learning, Causal Inference, Data Science, Computer Vision, GPU Programming}
+
+% ------------------------------------------------------------------
+\ecvsection{Education and training}
+
+
+\ecvtitlelevel{2026 -- Present}{MSc in Computer Science, Artificial Intelligence}{ISCED~7}
+\ecvitem{}{University of Catania, Department of Mathematics and Computer Science, Catania (Italy)}
+\ecvitem{}{Focus on AI and Deep Learning Algorithms}
+
+\ecvtitlelevel{2023 -- 2026}{BSc in Computer Science}{ISCED~6}
+\ecvitem{}{University of Catania, Department of Mathematics and Computer Science, Catania (Italy)}
+\ecvitem{}{\ecvhighlight{Final grade}\quad 110/110 cum laude}
+\ecvitem{}{\ecvhighlight{Thesis}\quad Inferring dependency DAGs from co-occurrence observations (in Italian). A differentiable framework (Gumbel-Sinkhorn, Task Graph Maximum Likelihood) that jointly learns a latent order of events and their dependency graph, applied to Alzheimer's disease progression on ADNI data. \newline
+Supervisors: \href{https://antoninofurnari.github.io}{Prof.\ Antonino Furnari}, \href{https://seminaraluigi.altervista.org}{Dr.\ Luigi Seminara} \newline
+\href{https://emanuelegaliano.github.io/bachelor-thesis/}{emanuelegaliano.github.io/bachelor-thesis}}
+
+\ecvtitlelevel{2018 -- 2022}{High school diploma (scientific track)}{ISCED~3}
+\ecvitem{}{Liceo Scientifico ``Ettore Majorana'', Scordia (Italy)}
+\ecvitem{}{\ecvhighlight{Final grade}\quad 100/100}
+
+% ------------------------------------------------------------------
+\ecvsection{Research experience}
+
+\ecvtitle{2026 -- Present}{Member of the Co-AI research group}
+\ecvitem{}{IPLAB (Image Processing Laboratory), Department of Mathematics and Computer Science, University of Catania}
+\ecvitem{}{Research on egocentric vision under the supervision of Prof.\ Antonino Furnari.}
+\ecvitem{}{Online key-step segmentation in egocentric procedural videos.}
+\ecvitem{}{\href{https://coai-iplab.github.io}{coai-iplab.github.io} \quad \href{https://iplab.dmi.unict.it}{iplab.dmi.unict.it}}
+
+% ------------------------------------------------------------------
+\ecvsection{Publications}
+
+% Solo il titolo: il paper è in double-blind review. Verificare che coincida con la versione inviata.
+\ecvitem{2026}{``ZeroChef: Benchmarking Open Vocabulary Key-Step Segmentation in Egocentric Procedural Vision''. Submitted.}
+
+% ------------------------------------------------------------------
+\ecvsection{Selected projects}
+
+\ecvtitle{}{Receipt}
+\ecvitem{}{Android app that reads totals, dates and shop names from receipts with on-device OCR (\mbox{RapidOCR}), sorts expenses into categories and tracks monthly card and cash spending. It works fully offline, with no account and no cloud. Port to Flutter of my earlier Python project PyReceipt.}
+\ecvitem{}{\ecvhighlight{Tools}\quad Flutter, Dart, ONNX Runtime, SQLite \newline
+\href{https://emanuelegaliano.github.io/Receipt/}{emanuelegaliano.github.io/Receipt}}
+
+\ecvtitle{2025}{MRI Alzheimer's Diagnosis}
+\ecvitem{}{Deep learning pipeline that classifies four stages of Alzheimer's disease (non-demented, very mild, mild, moderate) from structural MRI scans, with Grad-CAM maps to inspect the predictions. A custom ResNet-style CNN, designed for single-channel MRI and trained end-to-end, reached 95.2\% test accuracy (35k images). An SVM on its learned features reached 97.9\%, against 61--89\% for features from pretrained ResNet-18 and RadImageNet ResNet-50. Team project (3 students) for the Machine Learning course.}
+\ecvitem{}{\ecvhighlight{Tools}\quad Python, PyTorch, CNNs \newline
+\href{https://github.com/Diego54523/unict-ml-year-2025-group-5-ReLU-tanti}{github.com/Diego54523/unict-ml-year-2025-group-5-ReLU-tanti}}
+
+\ecvtitle{}{pyroclast}
+\ecvitem{}{Monte Carlo simulation tool for volcanic hazard assessment: it estimates the percentage of plant species destroyed by lava flows. The simulation runs in parallel on CPU and GPU with OpenCL.}
+\ecvitem{}{\ecvhighlight{Tools}\quad C/C++, OpenCL, PyOpenCL \newline
+\href{https://github.com/emanuelegaliano/pyroclast}{github.com/emanuelegaliano/pyroclast}}
+
+% ------------------------------------------------------------------
+\ecvsection{Personal skills}
+
+\ecvmothertongue{Italian}
+\ecvlanguageheader
+% TODO: livelli auto-valutati, da verificare
+\ecvlastlanguage{English}{B2}{B2}{B2}{B2}{B2}
+\ecvlanguagefooter
+\ecvitem{}{Cambridge B2 First exam in preparation.}
+
+\ecvblueitem{Technical skills}{
+\begin{ecvitemize}
+  \item \textbf{Programming}: Python, C/C++, Dart
+  \item \textbf{Machine learning}: PyTorch, convolutional neural networks, computer vision
+  \item \textbf{Parallel computing}: OpenCL, GPGPU
+  \item \textbf{Other}: Flutter, ONNX Runtime, SQLite, Git, LaTeX
+\end{ecvitemize}
+}
+
+\ecvblueitem{Certifications}{Claude Code in Action, Anthropic Academy (2026)}
+
+% ------------------------------------------------------------------
+\ecvsection{Additional information}
+
+\ecvblueitem{References}{Prof.\ Antonino Furnari, Associate Professor \newline
+Department of Mathematics and Computer Science, University of Catania \newline
+\href{mailto:antonino.furnari@unict.it}{antonino.furnari@unict.it}}
+
+\end{europasscv}
+\end{document}
