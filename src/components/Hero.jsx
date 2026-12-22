@@ -16,7 +16,7 @@ const Hero = () => {
           <div className="hero-lede">
             <p>
               Computer Science graduate (110/110 cum laude, UNICT), now a master's student
-              at the University of Catania and member of the <a href="https://coai-iplab.github.io" target="_blank" rel="noopener noreferrer">Co-AI</a> research
+              in Artificial Intelligence at the University of Catania and member of the <a href="https://coai-iplab.github.io" target="_blank" rel="noopener noreferrer">Co-AI</a> research
               group at <a href="https://iplab.dmi.unict.it" target="_blank" rel="noopener noreferrer">IPLAB</a>.
             </p>
             <p>

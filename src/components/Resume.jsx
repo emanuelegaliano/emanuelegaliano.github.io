@@ -10,8 +10,8 @@ const ExtLink = ({ href, children }) => (
 const journey = [
   {
     type: 'Education',
-    years: '2027 ─ Curr.',
-    title: 'Upcoming MSc in AI',
+    years: '2026 ─ Curr.',
+    title: 'MSc in AI',
     body: 'Focusing on Egocentric Vision and Advanced Machine Learning',
   },
   {

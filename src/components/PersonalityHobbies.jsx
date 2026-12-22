@@ -21,7 +21,7 @@ const PersonalityHobbies = () => {
   return (
     <section className="section section-dark" id="personality">
       <div className="container">
-        <p className="section-label"><span>03</span> Beyond Code</p>
+        <p className="section-label"><span>04</span> Beyond Code</p>
         <h2 className="sr-only">Beyond Code</h2>
 
         <div className="ph-grid">

@@ -364,6 +364,80 @@
 }
 
 /* =========================================================
+   PUBLICATIONS: figure on the left, reference on the right
+   ========================================================= */
+.pub-list > li {
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.pub-list > li:last-child {
+  padding-bottom: 0;
+}
+
+.pub {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.pub-figure {
+  display: block;
+  padding: 1rem;
+  background: #FFFFFF;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.pub-figure:hover {
+  border-color: #CBBFAB;
+}
+
+/* The image brings its own background and margins */
+.pub-figure-full {
+  padding: 0;
+  overflow: hidden;
+}
+
+.pub-figure img {
+  width: 100%;
+  height: auto;
+}
+
+.pub-title {
+  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.pub-authors {
+  color: var(--ink-soft);
+}
+
+.pub-authors strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.pub-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.pub-desc {
+  color: var(--ink-soft);
+  margin: 0.9rem 0 1.4rem;
+}
+
+@media (max-width: 900px) {
+  .pub {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* =========================================================
    RESUME: one timeline, arrow pointing up to the most recent item
    ========================================================= */
 .resume-header {

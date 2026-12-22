@@ -3,6 +3,7 @@ import './App.css'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import Resume from './components/Resume'
+import Publications from './components/Publications'
 import Work from './components/Work'
 import PersonalityHobbies from './components/PersonalityHobbies'
 import { socials } from './components/socials'
@@ -14,6 +15,7 @@ function App() {
       <main>
         <Hero />
         <Resume />
+        <Publications />
         <Work />
         <PersonalityHobbies />
       </main>

@@ -115,11 +115,11 @@ const Work = () => {
   return (
     <section className="section" id="work">
       <div className="container">
-        <p className="section-label"><span>02</span> Work</p>
+        <p className="section-label"><span>03</span> Work</p>
 
         <div className="work-header">
           <h2 className="section-title">
-            Selected Projects <em>&amp;</em> Research
+            Selected Projects
           </h2>
           <p className="work-sub">
             A curated showcase of artificial intelligence models, high-performance computing, and open-source software tools.
